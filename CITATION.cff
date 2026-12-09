@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you cite this book, please use the preferred citation below."
+title: "Полное руководство по Meta Ads на русском языке"
+abstract: "A complete guide to Meta Ads (Facebook and Instagram advertising) in Russian. 203 pages, 26 chapters, 6 appendices."
+authors:
+  - family-names: Aksanov
+    given-names: Marat
+    alias: "Марат Аксанов"
+    orcid: "https://orcid.org/0009-0005-1869-2548"
+    website: "https://aksanov.digital/about"
+version: "1.0"
+date-released: 2026-12-09
+license: CC-BY-ND-4.0
+doi: 10.5281/zenodo.DOI_PLACEHOLDER
+url: "https://aksanov.digital/books/meta-ads"
+repository-code: "https://github.com/aksanovdgtl-cmyk/meta-ads-book"
+keywords:
+  - Meta Ads
+  - Facebook Ads
+  - Instagram Ads
+  - Conversions API
+  - performance marketing
+preferred-citation:
+  type: book
+  title: "Полное руководство по Meta Ads на русском языке"
+  authors:
+    - family-names: Aksanov
+      given-names: Marat
+      alias: "Марат Аксанов"
+      orcid: "https://orcid.org/0009-0005-1869-2548"
+  year: 2026
+  edition: "1.0"
+  languages:
+    - ru
+  publisher:
+    name: "Aksanov.Digital"
+  doi: 10.5281/zenodo.DOI_PLACEHOLDER
+  url: "https://aksanov.digital/books/meta-ads"
