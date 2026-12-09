@@ -4,13 +4,13 @@
 
 ![Обложка книги «Полное руководство по Meta Ads на русском языке»](cover.png)
 
-Руководство по Meta Ads на русском языке. 203 страницы, 26 глав и 6 приложений: от аукциона и обучения системы до масштабирования и разбора кампаний. Книга бесплатная, скачивание без регистрации и без формы.
+Руководство по Meta Ads на русском языке. 203 страницы, 26 глав и 5 приложений: от аукциона и обучения системы до масштабирования и разбора кампаний. Книга бесплатная, скачивание без регистрации и без формы.
 
 Автор: [Марат Аксанов](https://aksanov.digital/about) ([ORCID 0009-0005-1869-2548](https://orcid.org/0009-0005-1869-2548)), [Aksanov.Digital](https://aksanov.digital).
 
 ## In English
 
-A complete guide to Meta Ads (Facebook and Instagram advertising) in Russian by Marat Aksanov. 203 pages, 26 chapters and 6 appendices: auction and learning phase, Business Portfolio and Ads Manager, pixel and Conversions API, attribution, campaign objectives, CBO and ABO, Advantage+, audiences and lookalikes, creatives and testing, lead forms, messaging ads, catalogs, reporting, optimization and scaling. 152 numbered figures: diagrams and interface screenshots.
+A complete guide to Meta Ads (Facebook and Instagram advertising) in Russian by Marat Aksanov. 203 pages, 26 chapters and 5 appendices: auction and learning phase, Business Portfolio and Ads Manager, pixel and Conversions API, attribution, campaign objectives, CBO and ABO, Advantage+, audiences and lookalikes, creatives and testing, lead forms, messaging ads, catalogs, reporting, optimization and scaling. 152 numbered figures: diagrams and interface screenshots.
 
 Free PDF, no registration. Licensed under [CC BY-ND 4.0](LICENSE): share the file freely, but only in full and unmodified.
 
@@ -88,7 +88,6 @@ Download: [aksanov.digital/books/meta-ads](https://aksanov.digital/books/meta-ad
 * шаблон нейминга
 * шпаргалка «что на каком уровне настраивается»
 * источники и как следить за изменениями Meta
-* что изменилось в этом издании
 
 ## Можно ли делиться
 
