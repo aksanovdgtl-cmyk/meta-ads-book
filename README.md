@@ -1,6 +1,6 @@
 # Полное руководство по Meta Ads на русском языке
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.DOI_PLACEHOLDER.svg)](https://doi.org/10.5281/zenodo.DOI_PLACEHOLDER)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24993022.svg)](https://doi.org/10.5281/zenodo.24993022)
 
 ![Обложка книги «Полное руководство по Meta Ads на русском языке»](cover.png)
 
@@ -14,7 +14,7 @@ A complete guide to Meta Ads (Facebook and Instagram advertising) in Russian by 
 
 Free PDF, no registration. Licensed under [CC BY-ND 4.0](LICENSE): share the file freely, but only in full and unmodified.
 
-Download: [aksanov.digital/books/meta-ads](https://aksanov.digital/books/meta-ads) or the [latest release](https://github.com/aksanovdgtl-cmyk/meta-ads-book/releases/latest). Archived copy with a permanent DOI: [10.5281/zenodo.DOI_PLACEHOLDER](https://doi.org/10.5281/zenodo.DOI_PLACEHOLDER).
+Download: [aksanov.digital/books/meta-ads](https://aksanov.digital/books/meta-ads) or the [latest release](https://github.com/aksanovdgtl-cmyk/meta-ads-book/releases/latest). Archived copy with a permanent DOI: [10.5281/zenodo.24993022](https://doi.org/10.5281/zenodo.24993022).
 
 ## Скачать
 
@@ -98,9 +98,9 @@ Download: [aksanov.digital/books/meta-ads](https://aksanov.digital/books/meta-ad
 
 ## Как цитировать
 
-Аксанов М. Полное руководство по Meta Ads на русском языке. Версия 1.0. 2026. DOI: [10.5281/zenodo.DOI_PLACEHOLDER](https://doi.org/10.5281/zenodo.DOI_PLACEHOLDER).
+Аксанов М. Полное руководство по Meta Ads на русском языке. Версия 1.0. 2026. DOI: [10.5281/zenodo.24993022](https://doi.org/10.5281/zenodo.24993022).
 
-Постоянная копия файла лежит в [Zenodo](https://zenodo.org/records/RECORD_PLACEHOLDER). Данные для ссылок в формате APA и BibTeX - в [CITATION.cff](CITATION.cff), GitHub показывает их кнопкой «Cite this repository».
+Постоянная копия файла лежит в [Zenodo](https://zenodo.org/records/24993022). Данные для ссылок в формате APA и BibTeX - в [CITATION.cff](CITATION.cff), GitHub показывает их кнопкой «Cite this repository».
 
 ## Ошибки и предложения
 

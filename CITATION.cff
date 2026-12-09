@@ -11,7 +11,7 @@ authors:
 version: "1.0"
 date-released: 2026-12-09
 license: CC-BY-ND-4.0
-doi: 10.5281/zenodo.DOI_PLACEHOLDER
+doi: 10.5281/zenodo.24993022
 url: "https://aksanov.digital/books/meta-ads"
 repository-code: "https://github.com/aksanovdgtl-cmyk/meta-ads-book"
 keywords:
@@ -34,5 +34,5 @@ preferred-citation:
     - ru
   publisher:
     name: "Aksanov.Digital"
-  doi: 10.5281/zenodo.DOI_PLACEHOLDER
+  doi: 10.5281/zenodo.24993022
   url: "https://aksanov.digital/books/meta-ads"
